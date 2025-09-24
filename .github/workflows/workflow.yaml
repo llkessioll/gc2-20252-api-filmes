@@ -1,5 +1,5 @@
 name: workflow-principal
-run-name: wokflow principal sendo executado
+run-name: wokflow principal modificada sendo executada
 on:
   push:
 jobs:
